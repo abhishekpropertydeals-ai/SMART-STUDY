@@ -1,0 +1,89 @@
+<!DOCTYPE html><html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SMART STUDY | Class 10</title>
+<style>
+body{margin:0;font-family:Arial,Helvetica,sans-serif;background:#f2f5fb}
+header{background:#2563eb;color:#fff;padding:15px}
+.header-box{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap}
+.logo{display:flex;align-items:center;gap:10px}
+.logo img{width:45px;height:45px;border-radius:50%}
+nav a{color:#fff;margin:0 10px;text-decoration:none;font-size:14px}
+.container{max-width:1100px;margin:auto;padding:20px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:15px}
+.card{background:#fff;border-radius:12px;padding:18px;box-shadow:0 4px 10px rgba(0,0,0,.08)}
+.btn{display:inline-block;margin-top:10px;padding:10px 16px;background:#2563eb;color:#fff;border-radius:8px;text-decoration:none;border:none;cursor:pointer;font-weight:bold}
+footer{background:#e5e7eb;text-align:center;padding:15px;font-size:14px}
+.badge{background:#22c55e;color:#fff;padding:4px 8px;border-radius:6px;font-size:12px}
+.hero{background:#e0e7ff;border-radius:14px;padding:20px;margin-bottom:20px}
+</style>
+</head>
+<body><header>
+  <div class="header-box">
+    <div class="logo">
+      <img src="logo.png" alt="Smart Study Logo">
+      <div>
+        <h2 style="margin:0">SMART STUDY</h2>
+        <small>Class 10 – Notes, MCQs & PYQs</small>
+      </div>
+    </div>
+    <nav>
+      <a href="#history">History</a>
+      <a href="#why">Why Us</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </div>
+</header><div class="container">  <div class="hero">
+    <h3>📚 Class 10 History – Smart & Simple</h3>
+    <p>Short notes FREE. Full notes, PYQs & Sample Papers low price me. Payment ke baad PDF WhatsApp par 5 minute me.</p>
+    <a class="btn" href="#history">Start Studying</a>
+  </div>  <div class="grid" id="history">
+    <div class="card">
+      <h3>📘 History Short Notes <span class="badge">FREE</span></h3>
+      <p>Chapter-wise short notes (Print Culture, Nationalism, etc.).</p>
+      <button class="btn" onclick="alert('Free short notes yahin dikhaye jaayenge.')">Open Free Notes</button>
+    </div><div class="card">
+  <h3>📂 History Full Notes (PDF)</h3>
+  <p>Exam-oriented full notes with diagrams.</p>
+  <button class="btn" onclick="buy('History Full Notes')">Buy @ ₹29</button>
+</div>
+
+<div class="card">
+  <h3>📝 History MCQs</h3>
+  <p>Board pattern MCQs with answers.</p>
+  <button class="btn" onclick="alert('MCQs section ready – questions add kar sakte ho.')">Practice MCQs</button>
+</div>
+
+<div class="card">
+  <h3>📄 History PYQs (PDF)</h3>
+  <p>Previous year board questions with solutions.</p>
+  <button class="btn" onclick="buy('History PYQs')">Buy @ ₹19</button>
+</div>
+
+  </div>  <div class="card" id="why" style="margin-top:20px">
+    <h3>⭐ Why SMART STUDY?</h3>
+    <ul>
+      <li>Simple language – Class 10 friendly</li>
+      <li>Low price PDFs</li>
+      <li>Fast WhatsApp delivery</li>
+      <li>No login, no confusion</li>
+    </ul>
+  </div>  <div class="card" id="about" style="margin-top:20px">
+    <h3>ℹ️ About Us</h3>
+    <p>SMART STUDY ek student-made platform hai jahan Class 10 ke liye simple aur exam-focused content milta hai.</p>
+  </div>  <div class="card" id="contact" style="margin-top:20px">
+    <h3>📞 Contact & Payment</h3>
+    <p>UPI / QR Payment accepted</p>
+    <p>WhatsApp / Call: <b>8757766871</b></p>
+    <a class="btn" href="https://wa.me/918757766871" target="_blank">WhatsApp Now</a>
+  </div></div><footer>
+<p>Payment ke baad PDF WhatsApp par 5 minute me milega</p>
+<p>© 2026 SMART STUDY</p>
+</footer><script>
+function buy(item){
+  alert(item + ' ke liye QR scan karke pay karein. Payment ke baad WhatsApp par message karein: 8757766871');
+}
+</script></body>
+</html>
